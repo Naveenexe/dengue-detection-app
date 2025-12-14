@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: rgb(var(--primary));
+  --color-secondary: rgb(var(--secondary));
+  --color-accent: rgb(var(--accent));
+  --color-background: rgb(var(--background));
+  --color-surface: rgb(var(--surface));
+  --color-text: rgb(var(--text));
+  --color-muted: rgb(var(--muted));
+}
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  /* Enforced Dark Medical Theme */
+  --primary: 45 212 191;
+  /* Teal 400 */
+  --secondary: 14 165 233;
+  /* Sky 500 */
+  --accent: 244 63 94;
+  /* Rose 500 */
+  --background: 11 18 33;
+  /* Deep Navy */
+  --surface: 30 41 59;
+  /* Slate 800 */
+  --text: 241 245 249;
+  /* Slate 100 */
+  --muted: 148 163 184;
+  /* Slate 400 */
+
+  color-scheme: dark;
+  color: rgb(var(--text));
+  background-color: rgb(var(--background));
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+  margin: 0 auto;
+  text-align: center;
+}
